@@ -10,8 +10,8 @@ import os
 
 ENTRY = (
     "Sorry I'm late \u2014 I got drafted as an emergency bridesmaid on my "
-    "way here and the bride refused to let me leave until the photos "
-    "were done."
+    "way here and by the time the photos were done I'd accidentally "
+    "married the best man."
 )
 
 
